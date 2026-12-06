@@ -77,7 +77,7 @@ export default defineConfig([
     dts: true,
     footer: nestTypesFooter,
     sourcemap: true,
-    target: 'node16',
+    target: 'node18',
     platform: 'node',
     shims: true,
   },
@@ -87,7 +87,7 @@ export default defineConfig([
     entry: { 'worker-entry': 'src/transports/worker-entry.ts' },
     format: ['cjs'],
     dts: false,
-    target: 'node16',
+    target: 'node18',
     platform: 'node',
   },
   // Browser / edge entry: must stay free of Node built-ins.
@@ -115,7 +115,7 @@ export default defineConfig([
     entry: { 'cli/index': 'src/cli/index.ts' },
     format: ['cjs'],
     dts: false,
-    target: 'node16',
+    target: 'node18',
     platform: 'node',
   },
 ]);
